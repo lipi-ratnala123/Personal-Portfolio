@@ -1,0 +1,434 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fc;
+    color: #333333;
+}
+header {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+nav {
+    background-color: #1d3557;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+}
+nav a {
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+nav a:hover {
+    color: #fca311;
+    transform: translateY(-3px);
+}
+.project-card,
+.education-card,
+.experience-card {
+    background-color: #f8faff;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 4px solid #1d3557;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover,
+.education-card:hover,
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.project-card h3,
+.education-card h3,
+.experience-card h3 {
+    color: #1d3557;
+}
+body {
+    font-size: 16px;
+    line-height: 1.6;
+}
+section h2 {
+    color: #14213d;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+section h3 {
+    font-size: 20px;
+}
+section p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555555;
+}
+section li {
+    margin-bottom: 8px;
+}
+.hero {
+    text-align: center;
+    padding: 80px 30px;
+    background-color: #eaf2ff;
+    margin: 20px;
+    border-radius: 12px;
+}
+.hero h2 {
+    font-size: 36px;
+    color: #14213d;
+}
+.hero h3 {
+    color: #1d3557;
+    font-size: 22px;
+}
+.hero p {
+    max-width: 650px;
+    margin: 20px auto;
+}
+.hero-btn {
+    display: inline-block;
+    background-color: #1d3557;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.hero-btn:hover {
+    background-color: #fca311;
+    color: #14213d;
+    transform: translateY(-3px);
+}
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1d3557;
+    display: block;
+    margin: 20px auto;
+}
+@media (max-width: 768px) {
+    header {
+        padding: 25px 10px;
+    }
+    header h1 {
+        font-size: 26px;
+    }
+    nav {
+        padding: 10px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+    section {
+        margin: 12px;
+        padding: 18px;
+    }
+    .hero {
+        padding: 40px 15px;
+    }
+    .hero h2 {
+        font-size: 27px;
+    }
+    .hero h3 {
+        font-size: 18px;
+    }
+    .profile-img {
+        width: 140px;
+        height: 140px;
+    }
+    .hero-btn {
+        display: inline-block;
+        margin: 8px;
+    }
+    .project-card,
+    .education-card,
+    .experience-card {
+        width: 100%;
+        max-width: 100%;
+    }
+    #contactForm {
+        width: 100%;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+/* Contact Form Styling */
+
+#contactForm {
+    max-width: 600px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#contactForm label {
+    font-weight: bold;
+    color: #14213d;
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+#contactForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+#contactForm button {
+    background-color: #1d3557;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#contactForm button:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 30px;
+}
+footer p {
+    margin: 8px 0;
+}
+footer a {
+    color: #fca311;
+    text-decoration: none;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+#projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+#projects h2 {
+    width: 100%;
+}
+.project-card {
+    flex: 1 1 300px;
+    max-width: 450px;
+}
+#education,
+#experience {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+#education h2,
+#experience h2 {
+    width: 100%;
+}
+.education-card,
+.experience-card {
+    flex: 1 1 300px;
+    max-width: 500px;
+}
+@media (max-width: 480px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+    nav a {
+        margin: 4px;
+        padding: 6px 8px;
+        font-size: 13px;
+    }
+}
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #1d3557;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+#topBtn:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+nav a:hover {
+    color: #fca311;
+    transform: translateY(-3px);
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+section {
+    animation: fadeIn 0.8s ease-in-out;
+}
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+.dark-mode section {
+    background-color: #1e1e1e;
+    color: white;
+}
+.dark-mode section h2,
+.dark-mode section h3,
+.dark-mode section p {
+    color: white;
+}
+.dark-mode .project-card,
+.dark-mode .education-card,
+.dark-mode .experience-card {
+    background-color: #292929;
+    color: white;
+}
+.dark-mode #contactForm label {
+    color: white;
+}
+#themeBtn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #fca311;
+    color: #14213d;
+    font-weight: bold;
+}
+.dark-mode .project-card,
+.dark-mode .education-card,
+.dark-mode .experience-card {
+    border-left-color: #fca311;
+}
+.dark-mode #contactForm input,
+.dark-mode #contactForm textarea {
+    background-color: #292929;
+    color: white;
+    border: 1px solid #666;
+}
+.dark-mode #contactForm input::placeholder,
+.dark-mode #contactForm textarea::placeholder {
+    color: #bbb;
+}
+.dark-mode .hero {
+    background-color: #292929;
+}
+.dark-mode .hero h2,
+.dark-mode .hero h3,
+.dark-mode .hero p {
+    color: white;
+}
+#menuBtn {
+    display: none;
+    background-color: #fca311;
+    color: #14213d;
+    border: none;
+    padding: 8px 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+#navLinks {
+    display: inline-flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    #menuBtn {
+        display: block;
+    }
+    #navLinks {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    #navLinks.active {
+        display: flex;
+    }
+}
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+.social-links a {
+    color: #fca311;
+    font-size: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.social-links a:hover {
+    color: white;
+    transform: translateY(-5px);
+}
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
